@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  min-height: 560px;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #172033;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app {
+  padding: 14px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.app-header p {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: #667085;
+}
+
+.screen {
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e4e7ec;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 17px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #344054;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  padding: 10px;
+  background: #ffffff;
+  color: #101828;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #3867ff;
+  box-shadow: 0 0 0 3px rgba(56, 103, 255, 0.15);
+}
+
+.primary-button,
+.secondary-button,
+.danger-button,
+.icon-button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primary-button {
+  width: 100%;
+  margin-top: 12px;
+  background: #244cff;
+  color: #ffffff;
+}
+
+.secondary-button {
+  width: 100%;
+  margin-top: 10px;
+  background: #eef2ff;
+  color: #244cff;
+}
+
+.danger-button {
+  width: 100%;
+  margin-top: 10px;
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.icon-button {
+  background: #101828;
+  color: #ffffff;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+
+.primary-button:hover {
+  background: #1839d8;
+}
+
+.secondary-button:hover {
+  background: #dfe6ff;
+}
+
+.danger-button:hover {
+  background: #fecdca;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: #667085;
+  line-height: 1.5;
+}
+
+.alert {
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.alert.success {
+  background: #dcfae6;
+  color: #067647;
+  border: 1px solid #abefc6;
+}
+
+.alert.error {
+  background: #fee4e2;
+  color: #b42318;
+  border: 1px solid #fecdca;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.tab-button {
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  color: #344054;
+  border-radius: 10px;
+  padding: 9px 6px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.tab-button.active {
+  background: #244cff;
+  color: #ffffff;
+  border-color: #244cff;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-title h2 {
+  margin-bottom: 0;
+}
+
+.section-title span {
+  background: #eef2ff;
+  color: #244cff;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.secret-list {
+  margin-top: 12px;
+}
+
+.secret-item {
+  border: 1px solid #e4e7ec;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fcfcfd;
+}
+
+.secret-name {
+  font-weight: 700;
+  margin-bottom: 8px;
+  word-break: break-word;
+}
+
+.secret-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.small-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 6px;
+  cursor: pointer;
+  background: #eef2ff;
+  color: #244cff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.small-button.danger {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.empty-state {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.checkbox-row input {
+  width: auto;
+}

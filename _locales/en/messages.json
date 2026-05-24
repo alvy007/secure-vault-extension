@@ -1,0 +1,8 @@
+{
+  "appName": {
+    "message": "Secure Vault"
+  },
+  "appDesc": {
+    "message": "A privacy-first local password and secret manager with AES-256 encryption."
+  }
+}

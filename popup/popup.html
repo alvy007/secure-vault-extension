@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Vault</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div>
+        <h1>Secure Vault</h1>
+        <p>Local encrypted password manager</p>
+      </div>
+      <button id="lockButton" class="icon-button hidden" type="button" title="Lock vault">
+        Lock
+      </button>
+    </header>
+
+    <section id="alertBox" class="alert hidden"></section>
+
+    <section id="lockedScreen" class="screen">
+      <div class="card">
+        <h2 id="authTitle">Unlock Vault</h2>
+        <p id="authSubtitle">Enter your master password to continue.</p>
+
+        <label for="masterPassword">Master Password</label>
+        <input id="masterPassword" type="password" minlength="4" autocomplete="current-password"
+          placeholder="Enter master password" />
+
+        <button id="authButton" class="primary-button" type="button">
+          Unlock
+        </button>
+
+        <p class="hint">
+          Your data stays local and encrypted in this browser.
+        </p>
+      </div>
+    </section>
+
+    <section id="dashboardScreen" class="screen hidden">
+      <nav class="tabs">
+        <button class="tab-button active" type="button" data-tab="vaultTab">
+          Vault
+        </button>
+        <button class="tab-button" type="button" data-tab="encryptorTab">
+          Encryptor
+        </button>
+        <button class="tab-button" type="button" data-tab="settingsTab">
+          Settings
+        </button>
+      </nav>
+
+      <section id="vaultTab" class="tab-panel active">
+        <div class="card">
+          <h2>Add Secret</h2>
+
+          <label for="secretName">Name</label>
+          <input id="secretName" type="text" autocomplete="off" placeholder="Example: Gmail" />
+
+          <label for="secretValue">Secret Value</label>
+          <textarea id="secretValue" rows="4" placeholder="Password, API key, note..."></textarea>
+
+          <button id="saveSecretButton" class="primary-button" type="button">
+            Save Secret
+          </button>
+        </div>
+
+        <div class="card">
+          <div class="section-title">
+            <h2>Saved Secrets</h2>
+            <span id="secretCount">0</span>
+          </div>
+
+          <div id="secretList" class="secret-list">
+            <p class="empty-state">No secrets saved yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="encryptorTab" class="tab-panel">
+        <div class="card">
+          <h2>Text Encryptor</h2>
+
+          <label for="textInput">Text</label>
+          <textarea id="textInput" rows="5" placeholder="Enter text to encrypt or encrypted data to decrypt"></textarea>
+
+          <label for="textPassword">Password</label>
+          <input id="textPassword" type="password" autocomplete="new-password" placeholder="Enter password" />
+
+          <div class="button-row">
+            <button id="encryptTextButton" class="primary-button" type="button">
+              Encrypt
+            </button>
+            <button id="decryptTextButton" class="secondary-button" type="button">
+              Decrypt
+            </button>
+          </div>
+
+          <label for="textOutput">Output</label>
+          <textarea id="textOutput" rows="5" readonly placeholder="Result will appear here"></textarea>
+
+          <button id="copyOutputButton" class="secondary-button" type="button">
+            Copy Output
+          </button>
+        </div>
+      </section>
+
+      <section id="settingsTab" class="tab-panel">
+        <div class="card">
+          <h2>Quick Settings</h2>
+
+          <label class="checkbox-row">
+            <input id="autoLockToggle" type="checkbox" />
+            <span>Enable auto-lock</span>
+          </label>
+
+          <label for="timeoutMinutes">Auto-lock timeout</label>
+          <select id="timeoutMinutes">
+            <option value="1">1 minute</option>
+            <option value="5">5 minutes</option>
+            <option value="10">10 minutes</option>
+            <option value="15">15 minutes</option>
+            <option value="30">30 minutes</option>
+          </select>
+
+          <button id="saveSettingsButton" class="primary-button" type="button">
+            Save Settings
+          </button>
+
+          <button id="exportBackupButton" class="secondary-button" type="button">
+            Export Encrypted Backup
+          </button>
+
+          <button id="openOptionsButton" class="secondary-button" type="button">
+            Open Full Settings
+          </button>
+
+          <button id="clearAllButton" class="danger-button" type="button">
+            Clear All Data
+          </button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+
+</html>

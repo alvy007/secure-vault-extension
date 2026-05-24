@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #172033;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.settings-page {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 18px;
+}
+
+.page-header {
+  margin-bottom: 18px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.page-header p {
+  margin: 8px 0 0;
+  color: #667085;
+  font-size: 15px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e4e7ec;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+}
+
+.card h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #344054;
+}
+
+select {
+  width: 100%;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  padding: 11px;
+  background: #ffffff;
+  color: #101828;
+  outline: none;
+}
+
+select:focus {
+  border-color: #3867ff;
+  box-shadow: 0 0 0 3px rgba(56, 103, 255, 0.15);
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.checkbox-row input {
+  width: 18px;
+  height: 18px;
+}
+
+.primary-button,
+.secondary-button,
+.danger-button {
+  border: 0;
+  border-radius: 10px;
+  padding: 11px 14px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primary-button {
+  margin-top: 16px;
+  background: #244cff;
+  color: #ffffff;
+}
+
+.secondary-button {
+  background: #eef2ff;
+  color: #244cff;
+}
+
+.danger-button {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.primary-button:hover {
+  background: #1839d8;
+}
+
+.secondary-button:hover {
+  background: #dfe6ff;
+}
+
+.danger-button:hover {
+  background: #fecdca;
+}
+
+.muted {
+  margin: 0 0 14px;
+  color: #667085;
+  line-height: 1.6;
+}
+
+.danger-zone {
+  border-color: #fecdca;
+}
+
+.privacy-list {
+  margin: 0;
+  padding-left: 20px;
+  color: #344054;
+  line-height: 1.8;
+}
+
+.footer {
+  text-align: center;
+  color: #667085;
+  font-size: 13px;
+  padding: 10px 0 20px;
+}
+
+.alert {
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.alert.success {
+  background: #dcfae6;
+  color: #067647;
+  border: 1px solid #abefc6;
+}
+
+.alert.error {
+  background: #fee4e2;
+  color: #b42318;
+  border: 1px solid #fecdca;
+}
+
+.hidden {
+  display: none !important;
+}

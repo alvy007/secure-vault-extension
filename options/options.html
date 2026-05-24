@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Vault Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+
+<body>
+  <main class="settings-page">
+    <header class="page-header">
+      <h1>Secure Vault Settings</h1>
+      <p>Manage security, auto-lock, backup, and data options.</p>
+    </header>
+
+    <section id="alertBox" class="alert hidden"></section>
+
+    <section class="card">
+      <h2>Security Settings</h2>
+
+      <label class="checkbox-row">
+        <input id="autoLockToggle" type="checkbox" />
+        <span>Enable auto-lock</span>
+      </label>
+
+      <label for="timeoutMinutes">Auto-lock timeout</label>
+      <select id="timeoutMinutes">
+        <option value="1">1 minute</option>
+        <option value="5">5 minutes</option>
+        <option value="10">10 minutes</option>
+        <option value="15">15 minutes</option>
+        <option value="30">30 minutes</option>
+      </select>
+
+      <label for="clipboardClearSeconds">Clipboard auto-clear time</label>
+      <select id="clipboardClearSeconds">
+        <option value="10">10 seconds</option>
+        <option value="30">30 seconds</option>
+        <option value="60">60 seconds</option>
+        <option value="120">120 seconds</option>
+      </select>
+
+      <button id="saveSettingsButton" class="primary-button" type="button">
+        Save Settings
+      </button>
+    </section>
+
+    <section class="card">
+      <h2>Backup</h2>
+      <p class="muted">
+        Exported backup remains encrypted. Keep your master password safe, because without it you cannot decrypt your
+        vault.
+      </p>
+
+      <button id="exportBackupButton" class="secondary-button" type="button">
+        Export Encrypted Backup
+      </button>
+    </section>
+
+    <section class="card danger-zone">
+      <h2>Danger Zone</h2>
+      <p class="muted">
+        Clearing all data will remove your master password, encrypted vault, settings, and session data from this
+        browser.
+      </p>
+
+      <button id="clearAllButton" class="danger-button" type="button">
+        Clear All Secure Vault Data
+      </button>
+    </section>
+
+    <section class="card">
+      <h2>Privacy Notice</h2>
+      <ul class="privacy-list">
+        <li>No cloud server is used.</li>
+        <li>No analytics or tracking is used.</li>
+        <li>Vault data is stored locally only.</li>
+        <li>Secrets are encrypted before storage.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>Secure Vault Extension v1.0.0</p>
+    </footer>
+  </main>
+
+  <script type="module" src="options.js"></script>
+</body>
+
+</html>
